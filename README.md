@@ -41,6 +41,7 @@ Working on Joomla!'s accessibility, improving open-source software and helping p
 
 - 💻 [GitHub](https://github.com/rdeutz)
 - 🌐 [Robert Deutz Business Solution](https://rdbs.de/)
-- - 🌐 [BackupMonkey](https://backupmonkey.io/)
+- 🌐 [BackupMonkey](https://backupmonkey.io/)
 - 🐘 [Mastodon](https://mastodon.social/@rdeutz)
 
+[![An image of @rdeutz's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/rdeutz)](https://holopin.io/@rdeutz)
